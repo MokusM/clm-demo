@@ -2,6 +2,8 @@
 
 A nine-slide CLM (closed loop marketing) presentation for iPad, built as a portfolio demo. Product **Loremex®** and company **IPSUM** are fictional. All texts are English copy written for the demo; the studies, numbers and references are made up. The slide composition follows a real 2020 iPad presentation layout. Its brand, photos and 3D icons are not used: all imagery in the demo was generated anew.
 
+Live demo: https://mokusm.github.io/clm-demo/
+
 ## Stack
 
 - Vite 8, Vue 3.5 (`<script setup>`), plain JavaScript
